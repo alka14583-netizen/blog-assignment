@@ -4,11 +4,11 @@ import { createContext, useEffect, useState } from "react";
 const LikeContext = createContext();
 
 function BlogList() {
-const [posts, setPosts] = useState([]);
+  const [posts, setPosts] = useState([]);
   const [like, setLike] = useState(5);
   const [isdataLoading, setIsDataLoading] = useState(true);
   useEffect(()=>{
-    fetch('http://localhost:5000/blogs')
+    fetch('http://localhost:3000/blogs')
     .then(response => response.json())
     .then(data => {
      setPosts(data);

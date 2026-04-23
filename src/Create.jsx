@@ -12,7 +12,7 @@ function Create() {
     e.preventDefault();
     const blog = { title, body, img, author };
        
-    fetch("http://localhost:5000/blogs", {
+    fetch("http://localhost:3000/blogs", {
       method: "POST",
       headers: {
         "Content-Type": "application/json"

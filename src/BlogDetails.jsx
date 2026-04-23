@@ -6,14 +6,14 @@ function BlogDetails(){
     const navigate = useNavigate();
 
     function fetchBlogDetails() {
-        fetch(`http://localhost:5000/blogs/${id}`)
+        fetch(`http://localhost:3000/blogs/${id}`)
             .then(response => response.json())
             .then(data => setBlog(data))
             .catch(error => console.error('Error fetching blog details:', error));
     }
 
     function handleDelete() {
-        fetch(`http://localhost:5000/blogs/${id}`, {
+        fetch(`http://localhost:3000/blogs/${id}`, {
             method: 'DELETE',
         }).then(() => {
           navigate('/');
